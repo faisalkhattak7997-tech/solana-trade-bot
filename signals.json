@@ -1,6 +1,27 @@
 {
   "signals": [
     {
+      "token": "Stonks Classic",
+      "symbol": "StonksC",
+      "address": "4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump",
+      "label": "BUY",
+      "score": 61,
+      "tech_score": 61,
+      "narr_bonus": 0,
+      "narrative": null,
+      "all_narratives": [],
+      "price": 0.0001535,
+      "change_1h": 196.0,
+      "liquidity": 24489.16,
+      "volume_1h": 195863.49,
+      "mcap": 153553.0,
+      "dex_url": "https://dexscreener.com/solana/h1aayrtxjuyendxll9ahk27ys4dht1ersgea2b9zgeut",
+      "time": "22:42:17",
+      "date": "2026-12-21",
+      "traded": false,
+      "tx": null
+    },
+    {
       "token": "Classic Toly",
       "symbol": "CTOLY",
       "address": "BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump",
@@ -1071,38 +1092,17 @@
       "date": "2026-12-20",
       "traded": false,
       "tx": null
-    },
-    {
-      "token": "Declaude",
-      "symbol": "DECLAUDE",
-      "address": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-      "label": "BUY",
-      "score": 61,
-      "tech_score": 61,
-      "narr_bonus": 0,
-      "narrative": null,
-      "all_narratives": [],
-      "price": 0.0003909,
-      "change_1h": 136.0,
-      "liquidity": 56683.25,
-      "volume_1h": 326908.65,
-      "mcap": 390774.0,
-      "dex_url": "https://dexscreener.com/solana/bgipfw4n815gdypqr8rcrtavs9tnajcdn6paqaqbvgdw",
-      "time": "01:57:05",
-      "date": "2026-12-20",
-      "traded": false,
-      "tx": null
     }
   ],
   "trades": [],
   "stats": {
-    "scans": 3197,
-    "signals": 20796,
+    "scans": 3198,
+    "signals": 20797,
     "trades": 0
   },
   "wallet": {
     "address": "",
     "balance": 0.2
   },
-  "last_scan": "2026-12-21 15:26:58 UTC"
+  "last_scan": "2026-12-21 22:42:17 UTC"
 }
