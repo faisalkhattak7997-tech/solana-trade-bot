@@ -1,6 +1,71 @@
 {
   "signals": [
     {
+      "token": "Justice for Zolo",
+      "symbol": "ZOLO",
+      "address": "HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC",
+      "label": "BUY",
+      "score": 56,
+      "tech_score": 56,
+      "narr_bonus": 0,
+      "narrative": null,
+      "all_narratives": [],
+      "price": 7.206e-05,
+      "change_1h": 194.0,
+      "liquidity": 17798.92,
+      "volume_1h": 130340.09,
+      "mcap": 72065.0,
+      "dex_url": "https://dexscreener.com/solana/9zw56r5sg2rk5lypcrbckuszuebe1agrns7b3hjzzx5f",
+      "time": "08:34:30",
+      "date": "2026-12-31",
+      "traded": false,
+      "tx": null
+    },
+    {
+      "token": "Claude Land",
+      "symbol": "CL",
+      "address": "HG83Trh1CCffZXmchHrzP6XrUFB9LQMWMprjxamw2emn",
+      "label": "WATCH",
+      "score": 35,
+      "tech_score": 35,
+      "narr_bonus": 0,
+      "narrative": null,
+      "all_narratives": [],
+      "price": 9.092e-06,
+      "change_1h": 62.47,
+      "liquidity": 5212.37,
+      "volume_1h": 56385.87,
+      "mcap": 9081.0,
+      "dex_url": "https://dexscreener.com/solana/a3yaqdwjctxsnqbshpaz5h3sn4h5b1jxxx6ibyn5mdou",
+      "time": "08:34:30",
+      "date": "2026-12-31",
+      "traded": false,
+      "tx": null
+    },
+    {
+      "token": "self-replicating faucet",
+      "symbol": "faucet",
+      "address": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+      "label": "STRONG BUY",
+      "score": 81,
+      "tech_score": 61,
+      "narr_bonus": 20,
+      "narrative": "\ud83d\udc3e Animal",
+      "all_narratives": [
+        "\ud83d\udc3e Animal"
+      ],
+      "price": 0.0006065,
+      "change_1h": 158.0,
+      "liquidity": 55558.38,
+      "volume_1h": 519712.19,
+      "mcap": 606521.0,
+      "dex_url": "https://dexscreener.com/solana/dlq3s9mt8lwdmbrphaan8ke9sdfxj1t5tqc6yfw9opg2",
+      "time": "08:34:31",
+      "date": "2026-12-31",
+      "traded": false,
+      "tx": null
+    },
+    {
       "token": "AI New Year",
       "symbol": "AINY",
       "address": "HN5rbcJgAzAYsB1SXeNmxuL9CbobKyS8SzuUJfYipump",
@@ -1022,84 +1087,17 @@
       "date": "2026-12-29",
       "traded": false,
       "tx": null
-    },
-    {
-      "token": "Solana Testnet Miner",
-      "symbol": "TESTNET",
-      "address": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
-      "label": "WATCH",
-      "score": 42,
-      "tech_score": 32,
-      "narr_bonus": 10,
-      "narrative": "\ud83d\udcb0 DeFi",
-      "all_narratives": [
-        "\ud83d\udcb0 DeFi"
-      ],
-      "price": 6.429e-05,
-      "change_1h": 22.72,
-      "liquidity": 17558.24,
-      "volume_1h": 5266.54,
-      "mcap": 61030.0,
-      "dex_url": "https://dexscreener.com/solana/7xsa3xy83rkh2bbdo47mscyg8kxcxkyg7d3enyrnqqma",
-      "time": "11:28:49",
-      "date": "2026-12-29",
-      "traded": false,
-      "tx": null
-    },
-    {
-      "token": "401Crypto",
-      "symbol": "UNION DUES",
-      "address": "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP",
-      "label": "WATCH",
-      "score": 31,
-      "tech_score": 16,
-      "narr_bonus": 15,
-      "narrative": "\ud83d\udc65 Community",
-      "all_narratives": [
-        "\ud83d\udc65 Community"
-      ],
-      "price": 0.002191,
-      "change_1h": 19.18,
-      "liquidity": 3263.91,
-      "volume_1h": 1679.61,
-      "mcap": 7305.0,
-      "dex_url": "https://dexscreener.com/solana/dfkl36vun8hoo8zstyh7u1zaywvdlr7otxi3gatxucww",
-      "time": "11:28:49",
-      "date": "2026-12-29",
-      "traded": false,
-      "tx": null
-    },
-    {
-      "token": "TERREVA",
-      "symbol": "TERREVA",
-      "address": "2PHvqrnEXDsSdQJjdsmYukbrGAP8G22t8UtMnTy2pump",
-      "label": "STRONG BUY",
-      "score": 71,
-      "tech_score": 71,
-      "narr_bonus": 0,
-      "narrative": null,
-      "all_narratives": [],
-      "price": 0.0001359,
-      "change_1h": 449.0,
-      "liquidity": 23423.46,
-      "volume_1h": 203956.08,
-      "mcap": 130931.0,
-      "dex_url": "https://dexscreener.com/solana/hcxfcqgpastabvejwo2nqdgvk8tvbdadr5rtp3fss4dm",
-      "time": "03:26:03",
-      "date": "2026-12-29",
-      "traded": false,
-      "tx": null
     }
   ],
   "trades": [],
   "stats": {
-    "scans": 3235,
-    "signals": 21064,
+    "scans": 3236,
+    "signals": 21067,
     "trades": 0
   },
   "wallet": {
     "address": "",
     "balance": 0.2
   },
-  "last_scan": "2026-12-31 01:37:01 UTC"
+  "last_scan": "2026-12-31 08:34:29 UTC"
 }
